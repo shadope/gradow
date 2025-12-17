@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://di77v6pelapbx"]
+
+[ext_resource type="Script" path="res://character/scripts/jumper.gd" id="1_dxie0"]
+[ext_resource type="Texture2D" uid="uid://c78lpbyuvgmy2" path="res://character/assets/catTemp.png" id="2_cbywx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y3p22"]
+size = Vector2(124, 164)
+
+[node name="Jumper" type="Node2D"]
+script = ExtResource("1_dxie0")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D"]
+shape = SubResource("RectangleShape2D_y3p22")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D"]
+texture = ExtResource("2_cbywx")

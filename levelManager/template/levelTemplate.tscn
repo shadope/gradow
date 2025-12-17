@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://cecuwow1wairj"]
+
+[ext_resource type="Script" path="res://levelManager/template/level_template.gd" id="1_684s3"]
+[ext_resource type="PackedScene" uid="uid://di77v6pelapbx" path="res://character/jumper.tscn" id="2_iu1l8"]
+[ext_resource type="PackedScene" uid="uid://bq451sc1ba0qg" path="res://platforms/basePlatform.tscn" id="3_qcpjs"]
+
+[node name="LevelTemplate" type="Node2D"]
+script = ExtResource("1_684s3")
+jumperScene = ExtResource("2_iu1l8")
+
+[node name="BasePlatform" parent="." instance=ExtResource("3_qcpjs")]
+position = Vector2(575, 636)

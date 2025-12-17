@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://bq451sc1ba0qg"]
+
+[ext_resource type="Script" path="res://platforms/scripts/base_platform.gd" id="1_lqgcd"]
+[ext_resource type="Texture2D" uid="uid://tj752akqh25k" path="res://platforms/assets/tempPlatform.jpg" id="2_rrcvf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7h1uk"]
+size = Vector2(1031, 17)
+
+[node name="BasePlatform" type="Node2D" groups=["platforms"]]
+script = ExtResource("1_lqgcd")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(58.5, -1.5)
+shape = SubResource("RectangleShape2D_7h1uk")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+scale = Vector2(7.67167, 0.133333)
+texture = ExtResource("2_rrcvf")
