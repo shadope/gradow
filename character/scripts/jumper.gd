@@ -15,19 +15,19 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 	# move left and right 
-	#var velocity = Vector2.ZERO
-	#
-	#if Input.is_action_pressed("left"):
-		#velocity.x -= 1
-	#if Input.is_action_pressed("right"):
-		#velocity.x += 1
-	#
-	#
-	##we do not want the character to move faster diagonally - not sure if i need this TODO
-	#if velocity.length() > 0:
-		#velocity = velocity.normalized() * speed
-	#
-	#position += velocity * delta
-	#position = position.clamp(Vector2.ZERO, screenSize)
-	#self.position = position
+	var velocity = Vector2.ZERO
+	
+	if Input.is_action_pressed("left"):
+		velocity.x -= 1
+	if Input.is_action_pressed("right"):
+		velocity.x += 1
+	
+	
+	#we do not want the character to move faster diagonally - not sure if i need this TODO
+	if velocity.length() > 0:
+		velocity = velocity.normalized() * speed
+	
+	position += velocity * delta
+	position = position.clamp(Vector2.ZERO, screenSize)
+	self.position = position
 		
