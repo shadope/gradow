@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://tj752akqh25k" path="res://platforms/assets/tempPlatform.jpg" id="2_rrcvf"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7h1uk"]
-size = Vector2(1031, 17)
+size = Vector2(1188, 24)
 
 [node name="BasePlatform" type="Node2D" groups=["platforms"]]
 script = ExtResource("1_lqgcd")
@@ -12,7 +12,7 @@ script = ExtResource("1_lqgcd")
 [node name="StaticBody2D" type="StaticBody2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
-position = Vector2(58.5, -1.5)
+position = Vector2(-20, -1)
 shape = SubResource("RectangleShape2D_7h1uk")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]

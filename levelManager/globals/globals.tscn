@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://br4blioipqcvt"]
+
+[ext_resource type="Script" path="res://levelManager/globals/globals.gd" id="1_8y44o"]
+
+[node name="Globals" type="Node2D"]
+script = ExtResource("1_8y44o")

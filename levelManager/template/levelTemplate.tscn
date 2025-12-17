@@ -10,3 +10,6 @@ jumperScene = ExtResource("2_iu1l8")
 
 [node name="BasePlatform" parent="." instance=ExtResource("3_qcpjs")]
 position = Vector2(575, 636)
+
+[node name="BasePlatform2" parent="." instance=ExtResource("3_qcpjs")]
+position = Vector2(1462, 492)
